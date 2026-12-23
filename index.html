@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosy Tentu · AI Engineer and Python Developer</title>
+<meta name="description" content="Rosy Tentu builds LLM applications: document extraction, natural-language-to-SQL agents and MCP tools.">
+<meta property="og:title" content="Rosy Tentu, AI Engineer">
+<meta property="og:description" content="Messy documents into clean data. Plain questions into SQL.">
+<link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top">Rosy Tentu</a>
+  <div><a href="#agent">Agent demo</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact" class="btn small">Contact</a></div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>Messy documents in.<br>Clean data out.</h1>
+    <p class="lead">I'm Rosy, an AI engineer and Python developer in Hyderabad. I build LLM applications that read long documents, answer questions from databases and save teams hours of manual work.</p>
+    <p><a class="btn" href="#agent">Ask the agent demo</a> <a class="btn ghost" href="https://www.linkedin.com/in/rosy-tentu-52894020a/">View LinkedIn</a></p>
+  </div>
+  <div class="extract">
+    <div class="paper" id="paper">
+      <div class="beam" aria-hidden="true"></div>
+      <h3>Lease agreement (sample)</h3>
+      <p>This agreement is made between <mark data-k="landlord">Northwind Properties</mark> and <mark data-k="tenant">Blue Fern Studio</mark> for the premises at <mark data-k="premises">Unit 4, Lakeview Park</mark>.</p>
+      <p>The term begins on <mark data-k="start_date">1 April 2026</mark> and runs for <mark data-k="term">60 months</mark>. Monthly rent is <mark data-k="monthly_rent">₹2,40,000</mark>, rising by <mark data-k="escalation">5% each year</mark>.</p>
+    </div>
+    <pre class="json" aria-label="Extracted fields"><code id="json"></code></pre>
+    <button id="replay" class="btn small ghost">Extract again</button>
+  </div>
+</section>
+
+<section class="proof" aria-label="Results">
+  <p>Lease extraction accuracy went from <b class="y">about 70% to 90–95%</b>. The pipeline pulls <b class="g">500+ attributes</b>. A prompt framework I automated cut validation <b class="p">from weeks to 1 day</b>, and <b class="y">20+ colleagues</b> use my tools.</p>
+</section>
+
+<section id="agent" class="agent">
+  <h2>Ask in English. Watch it become SQL.</h2>
+  <p class="sub">A small simulation of how my multi-agent workflows operate. The data here is made up.</p>
+  <div class="qs" id="qs"></div>
+  <ol class="pipe" id="pipe"><li>Read intent</li><li>Write SQL</li><li>Validate</li><li>Answer</li></ol>
+  <div class="console">
+    <pre><code id="sql">Pick a question to start.</code></pre>
+    <div id="answer" class="answer" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>What I've built</h2>
+  <div class="projects">
+    <details open><summary><span>Lease abstraction at scale</span><em>~5,000 documents</em></summary>
+      <p>An LLM-RAG pipeline built with FastAPI and ChromaDB, using Gemini 2.5, GPT-4/4o and Llama 3. Multi-level prompts lifted accuracy from about 70% to 90–95% and sharply reduced manual review.</p></details>
+    <details><summary><span>Natural language to SQL agent</span><em>about 10s per question</em></summary>
+      <p>A custom multi-agent pipeline that interprets intent, generates and validates SQL, and returns answers. Medium-complexity questions take about 10 seconds on average.</p></details>
+    <details><summary><span>Engagement letter extraction</span><em>40–50% less manual work</em></summary>
+      <p>Python PDF parsing and prompt chains that extract and validate about 20 critical attributes, run across around 500 documents.</p></details>
+    <details><summary><span>MCP tools for team automation</span><em>20+ users</em></summary>
+      <p>I developed 4 of the 8 tools. The workflow cut manual effort by 40%.</p></details>
+    <details><summary><span>Agent workflows on Palantir Foundry</span><em>10–12 scenarios</em></summary>
+      <p>A platform that was new to me. I set it up and learned it while delivering, without a knowledge transfer.</p></details>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Personal projects</h2>
+  <p class="sub">Websites and apps I've built outside my day job.</p>
+  <div class="sites">
+    <article class="site">
+      <a class="shot" href="https://www.pechiyamman.in/" target="_blank" rel="noopener"><span class="bar">www.pechiyamman.in</span><img src="service.jpg" width="960" height="600" loading="lazy" alt="Home page of Pechiyamman Auto Service Zone"></a>
+      <div><h3>Pechiyamman Auto Service Zone</h3><p>A car and bike service centre site where visitors rotate 3D vehicle models, tap a part to see the service and preview paint colours. English and Tamil.</p><p class="tags">HTML, CSS, JavaScript, 3D model viewer</p><a class="btn small" href="https://www.pechiyamman.in/" target="_blank" rel="noopener">Visit the site</a></div>
+    </article>
+    <article class="site">
+      <a class="shot" href="https://ss-group-sepia.vercel.app/en" target="_blank" rel="noopener"><span class="bar">ss-group-sepia.vercel.app</span><img src="ss.jpg" width="960" height="600" loading="lazy" alt="Home page of Sisters &amp; Co."></a>
+      <div><h3>Sisters &amp; Co.</h3><p>One home for a family group of four ventures in education and baking, with enquiry forms, a gallery and English and Tamil versions.</p><p class="tags">Next.js, TypeScript, Tailwind, Sanity CMS</p><a class="btn small" href="https://ss-group-sepia.vercel.app/en" target="_blank" rel="noopener">Visit the site</a></div>
+    </article>
+    <article class="site">
+      <a class="shot" href="https://transports.pechiyamman.in/" target="_blank" rel="noopener"><span class="bar">transports.pechiyamman.in</span><img src="transports.jpg" width="960" height="600" loading="lazy" alt="Home page of Pechiyamman Transports"></a>
+      <div><h3>Pechiyamman Transports</h3><p>Goods vehicle hire with a guide to choosing a truck by load size and a booking form that opens WhatsApp with the trip filled in. English and Tamil.</p><p class="tags">HTML, CSS, JavaScript</p><a class="btn small" href="https://transports.pechiyamman.in/" target="_blank" rel="noopener">Visit the site</a></div>
+    </article>
+    <article class="site">
+      <div class="phone">
+        <p class="sms">Sample SMS: Rs.450 spent on card XX12 at Green Cafe.</p>
+        <p class="arrow" aria-hidden="true">↓</p>
+        <p class="entry"><span>Green Cafe<small>Food, credit card</small></span><b>₹450</b></p>
+        <p class="meter"><span></span></p><small>Food budget, sample</small>
+      </div>
+      <div><h3>Finance Tracker</h3><p>A mobile-friendly spending tracker for cards, savings and cash, with SMS import, budget alerts, due-date reminders and Excel or PDF export.</p><p class="tags">Next.js, TypeScript, Supabase with row-level security</p><p class="private">Private app, so there's no public link.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="stack">
+  <h2>My stack</h2>
+  <p class="sub">Choose a kind of work to light up the tools behind it.</p>
+  <div class="qs light" id="filters"></div>
+  <ul class="chips" id="chips"></ul>
+</section>
+
+<section>
+  <h2>Where I've been</h2>
+  <ol class="time">
+    <li><time>Oct 2024 to now</time><h3>Data Scientist, CBRE India</h3><p>Production LLM pipelines, agents and automation.</p></li>
+    <li><time>Jan to Jun 2024</time><h3>Student Engineer, Evertz Microsystems</h3><p>RAG prototypes, vector stores and the ELK stack.</p></li>
+    <li><time>Jul to Nov 2022</time><h3>AWS Cloud Intern, Technical Hub</h3><p>S3, load balancers, VPC and core AWS services.</p></li>
+    <li><time>2020 to 2024</time><h3>B.Tech in Computer Science, Aditya Engineering College</h3><p>CGPA 8.5 / 10.</p></li>
+  </ol>
+  <h3 class="certh">Certifications</h3>
+  <ul class="certs">
+    <li>Python programming (MTA), Microsoft</li><li>Palantir Foundry Aware, Palantir</li><li>AWS Cloud Practitioner, Amazon</li><li>Cloud and DevOps, EPAM</li><li>Database Foundation, Oracle Academy</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Have documents that need reading?</h2>
+  <p>Or a role that needs an AI engineer? Write to me.</p>
+  <p class="mail">rosy.tentu@gmail.com</p>
+  <p><button class="btn" id="copy">Copy email</button> <a class="btn ghost" href="mailto:rosy.tentu@gmail.com">Send email</a></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
